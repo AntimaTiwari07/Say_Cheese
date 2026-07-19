@@ -1,0 +1,62 @@
+name: say_cheese
+description: "Say Cheese — AI-powered smart camera companion app."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+  # Navigation
+  go_router: ^14.2.0
+
+  # State management
+  provider: ^6.1.2
+
+  # Camera & media (wired in during feature integration steps)
+  camera: ^0.11.0+2
+  video_player: ^2.9.1
+  permission_handler: ^11.3.1
+
+  # On-device ML (Steps 2 & 3 — pose/face + gesture support)
+  google_mlkit_commons: ^0.12.0
+  google_mlkit_face_detection: ^0.14.0
+  google_mlkit_pose_detection: ^0.15.0
+
+  # On-device speech recognition (Step 5 — native engine, no cloud STT)
+
+  # Local file storage for captured photos (Step 1)
+  path_provider: ^2.1.1
+
+  # Picking reference photos from Gallery/Google Photos (Pose Recommendation)
+  image_picker: ^1.1.2
+
+  # Networking (for talking to the Python detection backend / cloud API)
+  http: ^1.2.2
+  web_socket_channel: ^3.0.1
+
+  # Loads GROQ_API_KEY from a local .env file so the key never has to be
+  # passed on the command line and works in a normal installed APK.
+  flutter_dotenv: ^5.2.1
+
+  # Local persistence
+  shared_preferences: ^2.3.2
+
+  intl: ^0.19.0
+  photo_view: ^0.15.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
+    - assets/pose_data/
+    - assets/models/

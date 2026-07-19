@@ -1,0 +1,11 @@
+{
+  "_comment": "PLACEHOLDER — replace with the real file your Python pose/extractor.py produces for this reference photo (same schema, unchanged).",
+  "image_type": "SELFIE",
+  "face": {
+    "landmarks": {},
+    "center": {"x": 0.5, "y": 0.5},
+    "size": 0.3,
+    "rotation": {"roll": 0.0, "pitch": 0.0, "yaw": 0.0}
+  },
+  "hands": []
+}

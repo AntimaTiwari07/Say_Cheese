@@ -1,0 +1,33 @@
+{
+  "_comment": "PLACEHOLDER — replace with the real file your Python pose/extractor.py produces for this reference photo (same schema, unchanged).",
+  "image_type": "FULL_BODY",
+  "face": null,
+  "hands": [],
+  "body": {
+    "landmarks": {
+      "nose": {"x": 0.0, "y": -0.9, "visibility": 0.99},
+      "left_shoulder": {"x": -0.5, "y": 0.0, "visibility": 0.99},
+      "right_shoulder": {"x": 0.5, "y": 0.0, "visibility": 0.99},
+      "left_elbow": {"x": -0.9, "y": 0.4, "visibility": 0.9},
+      "right_elbow": {"x": 0.9, "y": 0.4, "visibility": 0.9},
+      "left_wrist": {"x": -1.1, "y": 0.9, "visibility": 0.85},
+      "right_wrist": {"x": 1.1, "y": 0.9, "visibility": 0.85},
+      "left_hip": {"x": -0.4, "y": 1.4, "visibility": 0.9},
+      "right_hip": {"x": 0.4, "y": 1.4, "visibility": 0.9},
+      "left_knee": {"x": -0.4, "y": 2.5, "visibility": 0.85},
+      "right_knee": {"x": 0.4, "y": 2.5, "visibility": 0.85},
+      "left_ankle": {"x": -0.4, "y": 3.6, "visibility": 0.8},
+      "right_ankle": {"x": 0.4, "y": 3.6, "visibility": 0.8}
+    },
+    "angles": {
+      "left_elbow": 140.0,
+      "right_elbow": 140.0,
+      "left_shoulder": 45.0,
+      "right_shoulder": 45.0,
+      "left_knee": 178.0,
+      "right_knee": 178.0,
+      "left_hip": 175.0,
+      "right_hip": 175.0
+    }
+  }
+}

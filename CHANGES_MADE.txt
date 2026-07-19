@@ -1,0 +1,20 @@
+Changes made
+
+1. Voice Capture
+- Replaced the Sherpa-ONNX audio/model pipeline with Android's native SpeechRecognizer through a Flutter platform channel.
+- Added partial and final speech decoding events while preserving SpeechService and VoiceCaptureController APIs.
+- Retained existing offline command parsing and camera command execution.
+
+2. Gesture Camera
+- Connected I Love You and Closed Fist gestures to real video start/stop operations.
+- Stops the image stream only while recording, saves the video through CameraService's persistent Gallery folder, adds it to GalleryProvider, then resumes gesture recognition.
+- Requests microphone permission and enables audio for gesture video recording.
+
+3. Gallery
+- Added PageView-based left/right media navigation to the existing detail screen.
+- Preserved existing media display, video playback, delete, enhance, and share controls.
+
+4. Voice and Gesture Performance
+- Android speech recognition now restarts its short native listening window while Voice Capture remains active, and final commands execute without stopping the voice session.
+- Gesture Camera now requests a low-resolution analysis stream and sends fewer, lower-cost frames to MediaPipe to keep the preview responsive.
+- The native MediaPipe recognizer is released when Gesture Camera closes, so it is not kept loaded while using Voice Capture.
